@@ -1,6 +1,6 @@
 cask "keyflag" do
-  version "0.2.0"
-  sha256 "8058ec7960b7459a77513de656b965a45d983f1f8a79eee55f066295730abd2d"
+  version "0.2.1"
+  sha256 "6cd2b410841cc34156704f9bc674888fc8aeb77bd24697b866e3c8a9bbdfcdd4"
 
   url "https://github.com/kurtcz/KeyFlag/releases/download/v#{version}/KeyFlag-#{version}.zip"
   name "KeyFlag"
