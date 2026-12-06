@@ -1,5 +1,3 @@
-# Homebrew cask for a tap (published copy: kurtcz/homebrew-tap, Casks/keyflag.rb).
-# After each release: set version and sha256 (shasum -a 256 build/KeyFlag-<version>.zip).
 cask "keyflag" do
   version "0.2.2"
   sha256 "bb871ebcded6541b6b2909d4df44ae4ab35d436a79da5c4a173c5cbf3a7a8c28"
